@@ -1,5 +1,5 @@
 {% set name = "adios4dolfinx" %}
-{% set version = "0.10.0.post0" %}
+{% set version = "0.11.0" %}
 {% set major_minor = version.rsplit(".", 1)[0] %}
 {% set post = "" %}
 
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/jorgensd/{{ name }}/archive/refs/tags/v{{ version }}{{ post }}.tar.gz
-  sha256: 6a937ea4c622c63a00a0c6993fc89c93b13f25a5a2c0492776fec47ce3cee9d2
+  sha256: 9f00020ecebf0b24a60007319303e5cc4c204fd075c165862a715c31317ce9b2
 
 build:
   number: 0
